@@ -45,16 +45,16 @@ output.
 | i009 | 65×69 | ❌ | 300 (budget) | 10,468 |
 | i010 | 65×68 | ❌ | 300 (budget) | 10,332 |
 
-**Practice score: 600,000 / 1,000,000 (6/10 puzzles solved).**
+**Practice score: 600,000 / 1,000,000 (6/10 puzzles solved)**, verified with
+the kit's own grader (`grade-local`, process driver): `answered: 10`,
+`passed: 1`, two executions byte-identical (deterministic), 24.9 s of the
+60 s wall budget per execution, entry size 35,221 bytes (limit 1 MiB).
 
 The four unsolved instances are the 60–70 tier: random grids at ~50%
 density where line solving forces almost nothing and single-cell probing
 forces nothing at the root, so they need deep search that does not fit the
 work budget. The solver still writes a well-formed (0-point) grid for them,
 so the entry passes the gate (every instance answered).
-
-Total practice runtime: ~25 s on this machine (60 s budget), well inside
-the wall even allowing for a slower grader.
 
 Verified locally with the kit scorer:
 
